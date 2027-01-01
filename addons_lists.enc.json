@@ -1,0 +1,10 @@
+{
+    "v": 1,
+    "alg": "PBKDF2-AES-256-GCM",
+    "iter": 100000,
+    "salt": "fuHtXhRCPn14D17fsLlLaw==",
+    "iv": "oBWfkAjXyCZheisW",
+    "ct": "QHf4f8tOUrwIevK0VyJxmwgn7umPked65Dx9KjstLvBbbgL1sZrK0k401/QhT7Ijb9w1/uhzd81E4Z5bBwyMuk9zdwW7Fse1MC9M28kJYLGe/yf4ZbPgMGOJHn4ppR3uTdsxqWv8t6TWmSJlPgDpdW4A6qTzrX2P8PppL6Dz0dan65J4iPNpa3VD8/jVgT2/P1Qc2Qp7zLx0X3WrqkhDfLoiR6aDofGbAbSwety45gQwc/y7Q6gnWQL/v8mViVyRfPXfJnu6aA/2ZX+wUvuNKiMfA3jMN2jbH6xJofCfwqxd0yRCdUSQxy39k19mTrBwmWBkhjDYPTuFD8KZ370S49QP6Fw0e3a+Twcdz1G5zjXacFH/tQaYbC7v951ODkW8mY3s6+iF0kcqpXW8cTq1ESVks0FrWK10Rx9pi/CJPX5OeXIaLigG",
+    "count": 1,
+    "updatedAt": 1798827041319
+}
